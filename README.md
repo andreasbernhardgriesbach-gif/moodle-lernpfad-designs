@@ -6,6 +6,8 @@ Ein erfundener Lernpfad rund um eine Abfüllanlage, dreimal anders gestaltet: al
 | --- | --- | --- |
 | ![Schrittkette, zwei von fünf Schritten erledigt](bilder/schrittkette.png) | ![Förderband, zwei von fünf Flaschen voll](bilder/foerderband.png) | ![Kacheln, zwei von fünf Schritten erledigt](bilder/kacheln.png) |
 
+Dazu gibt es ein [interaktives PDF zur Abfüllanlage](interaktives-pdf) mit Animation und automatischer Prüfung.
+
 ## Ausprobieren mit der Kurssicherung (empfohlen)
 
 1. Eine Datei aus [kurssicherungen](kurssicherungen) herunterladen.
