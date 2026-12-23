@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<title>Lernpfad in drei Designs</title>
+<meta name="claude:search" content="Drei HTML-Designs für denselben erfundenen Moodle-Lernpfad zu einer Abfüllanlage: Schrittkette, Förderband und Kacheln. Man schaltet zwischen den Designs um und gibt Schritte ab, der Fortschritt läuft in allen drei mit. Weiss, Dunkelblau und Signalorange mit kräftiger schmaler Schrift. Auch: Kursseite, Lernpfad-Vorlage, Mockup.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&family=Barlow+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e181e);--ink:light-dark(#10212b,#eef3f6);--soft:light-dark(#4d5d67,#a9b7c0);--line:light-dark(#c4ced5,#3a4a54);--field:light-dark(#eef2f4,#1a272f);--or:#ff6a00;--bl:#0b5394;--dk:#10212b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol{margin:0;padding:0}ol{list-style:none}
+h1,h2{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:800;line-height:1.02}
+.in{max-width:980px;margin-inline:auto;padding-inline:max(16px,4vw)}
+button{font:700 16px/1.2 Barlow,Arial,sans-serif;min-height:44px;padding:8px 16px;border:2px solid currentColor;border-radius:4px;background:none;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.go{background:var(--dk);color:#fff;border-color:var(--dk)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#kopf{padding-block:18px;border-bottom:2px solid var(--ink)}
+#kopf .in{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+#kopf h1{font-size:32px}#kopf p{font-size:14px;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:8px}nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<header id="kopf"><div class="in"><div><h1>Ein Lernpfad, drei Designs</h1><p>Erfundener Kurs der Technikschule Taktwil mit Beispieldaten.</p></div>
+<nav aria-label="Design wählen"><button id="t0" data-d="0">Schrittkette</button><button id="t1" data-d="1">Förderband</button><button id="t2" data-d="2">Kacheln</button></nav></div></header>
+<main>
+
+<style>
+#d0{padding-block:26px 32px}
+#d0 h2{font-size:46px}#d0 .un{color:var(--soft);margin:4px 0 18px}
+#d0 li{display:grid;grid-template-columns:62px minmax(0,1fr);column-gap:22px;background:linear-gradient(var(--ink),var(--ink)) 30px 0/3px 100% no-repeat}
+#d0 .nr{width:62px;height:62px;border:3px solid var(--ink);display:grid;place-items:center;font:800 32px/1 'Barlow Condensed',sans-serif;background:var(--bg);position:relative}
+#d0 .kt{border:2px solid var(--line);padding:9px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:space-between;min-height:62px;position:relative}
+#d0 .kt::before{content:"";position:absolute;right:100%;top:28px;width:24px;height:3px;background:var(--ink)}
+#d0 h3{font-size:18px}#d0 .kt p{font-size:15px;color:var(--soft)}
+#d0 .q{position:relative;height:50px;width:62px}
+#d0 .q::after{content:"";position:absolute;left:14px;top:22px;width:35px;height:6px;background:var(--ink)}
+#d0 .bd{align-self:center;font-size:15px;color:var(--soft)}
+#d0 .f .nr{background:var(--ink);color:var(--bg)}#d0 .f .bd{color:var(--ink);font-weight:700}
+#d0 .a .nr{background:var(--or);color:var(--dk);border-color:var(--dk)}
+#d0 .a .kt{background:var(--or);border-color:var(--or);color:var(--dk)}#d0 .a .kt p{color:var(--dk)}
+</style>
+<section id="d0" aria-labelledby="h0"><div class="in"><h2 id="h0">Wer stoppt das Füllen?</h2><p class="un">Lernpfad Abfüllanlage: Abgeben, Lösung ansehen, weiter zum nächsten Schritt.</p><ol id="l0"></ol></div></section>
+
+<style>
+#d1{background:#0b2f52;color:#fff;padding-top:26px}
+#d1 h2{font-size:46px}#d1 .un{color:#c9dcec;margin-top:4px}
+#hal{margin-top:14px;padding-top:16px;background:linear-gradient(#0b2f52 0 36%,#0b5394 36% 62%,#12406c 62%)}
+#fl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+#fl button{border:0;padding:0;border-radius:0;display:block;text-align:center}
+#fl svg{display:block;width:100%;height:auto}
+#fl button[aria-pressed=true] .um{stroke:#ff6a00;stroke-width:6}
+#bnd{height:34px;background:repeating-linear-gradient(90deg,#10212b 0 44px,#2b3f4b 44px 50px);border-block:4px solid #d5dde1}
+#nam{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;font-size:15px;padding-block:10px 16px;background:#12406c}#nam b{display:block}
+#inf{background:#fff;color:#10212b;padding-block:20px 26px}#inf .in{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+#inf h3{font:800 32px/1.05 'Barlow Condensed',sans-serif}#inf .tx{flex:1 1 300px}#inf .be{font-weight:700;margin-top:6px}
+@media(max-width:560px){#nam{font-size:13px}}
+</style>
+<section id="d1" aria-labelledby="h1b" hidden><div class="in"><h2 id="h1b">Wer stoppt das Füllen?</h2><p class="un">Lernpfad Abfüllanlage: Mit jedem Schritt wird eine Flasche voll.</p></div>
+<div id="hal"><div class="in" id="fl"></div></div><div id="bnd" aria-hidden="true"></div><div id="nm" style="background:#12406c"><div class="in" id="nam"></div></div>
+<div id="inf"><div class="in" id="inx"></div></div></section>
+
+<style>
+#d2 .hd{background:var(--or);color:var(--dk);padding-block:26px}
+#d2 .hd .in{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;align-items:end}
+#d2 h2{font-size:46px}#d2 .zl{font:800 64px/.85 'Barlow Condensed',sans-serif;white-space:nowrap}#d2 .zl span{font:700 16px/1 Barlow,Arial,sans-serif}
+#g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-block:16px 28px}
+#g2 li{border-radius:10px;padding:14px 16px;background:var(--field);display:grid;grid-template-columns:minmax(0,1fr) 76px;gap:2px 12px;align-content:space-between;min-height:168px}
+#g2 svg{width:76px;height:76px;grid-row:1/3;grid-column:2}
+#g2 h3{font:800 28px/1.05 'Barlow Condensed',sans-serif}#g2 p{font-size:15px}#g2 .st{grid-column:1/-1;font-weight:700;margin-top:8px}
+#g2 .f{background:var(--bl);color:#fff}
+#g2 .a{background:var(--dk);color:#fff;grid-column:1/-1;min-height:0}#g2 .a .st{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+#g2 .a .go{background:var(--or);color:var(--dk);border-color:var(--or)}
+#g2 .z{color:var(--soft)}
+@media(max-width:520px){#g2{grid-template-columns:minmax(0,1fr)}#g2 li{min-height:0}}
+:root[data-theme=dark] #g2 .a{outline:2px solid var(--or)}
+</style>
+<section id="d2" aria-labelledby="h2b" hidden><div class="hd"><div class="in"><div><h2 id="h2b">Wer stoppt das Füllen?</h2><p>Lernpfad Abfüllanlage, rund 90 Minuten</p></div><p class="zl" id="zl"></p></div></div><div class="in"><ol id="g2"></ol></div></section>
+</main>
+<style>#fus{padding-block:14px 24px}#fus .in{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}#fus p{font-size:14px;color:var(--soft)}</style>
+<footer id="fus"><div class="in"><p id="mel" aria-live="polite">Geben Sie einen Schritt ab, der Fortschritt läuft in allen Designs mit.</p><button id="neu">Zurück auf Anfang</button></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const S=[
+{k:'Anlage lesen',s:'Lesen',a:'Aufgabe',m:10,t:'Fünf Bauteile im Bild zuordnen.',b:'Zuordnung abgegeben'},
+{k:'Signale verstehen',s:'Signale',a:'Aufgabe',m:10,t:'Band, Ventil, B1 und B2 den Schritten zuordnen.',b:'Signaltabelle abgegeben'},
+{k:'GRAFCET ergänzen',s:'GRAFCET',a:'Aufgabe mit PDF',m:20,t:'Interaktives PDF ausfüllen und abgeben.',b:'PDF abgegeben'},
+{k:'Fehler finden',s:'Fehler',a:'Aufgabe mit 3D-Anlage',m:20,t:'Sensor B2 ausfallen lassen und beobachten.',b:'Beobachtung abgegeben'},
+{k:'Störung abfangen',s:'Störung',a:'Aufgabe',m:30,t:'Überwachungszeit wählen und begründen.',b:'Begründung abgegeben'}];
+const I=['<path d="M30 8h16v14c0 8 12 10 12 22v26H18V44c0-12 12-14 12-22z"/><path d="M18 50h40"/>','<path d="M6 56h12V22h18v34h18V22h16"/>','<path d="M26 6h24v18H26zM38 24v16M28 32h20M26 40h24v18H26zM38 58v12"/>','<path d="M38 8 70 66H6z"/><path d="M38 28v18M38 54v4"/>','<circle cx="38" cy="38" r="28"/><path d="M38 20v18l12 8"/>'];
+let n=2,w=2,d=0;
+const z=i=>i<n?'f':i===n?'a':'z',vor=i=>`öffnet sich nach Schritt ${i}`;
+const knopf=i=>`<button class="go" data-ok="${i}">Schritt ${i+1} abgeben</button>`;
+const flasche=(i)=>{const v=i<n?1:i===n?.5:0,h=112*v;return `<svg viewBox="0 0 140 250" aria-hidden="true">${i===n?'<path d="M62 0h16v26H62z" fill="#d5dde1"/><path d="M40 8h60v18H40z" fill="#ff6a00"/><path d="M66 26h8v30h-8z" fill="#5bb0f0"/>':''}<path d="M66 60h8v${i===n?124:0}h-8z" fill="#5bb0f0"/><path d="M38 ${238-h}h64V${v?238:238}H38z" fill="#5bb0f0"/><path class="um" d="M56 54h28v36c0 16 22 20 22 44v96q0 12-12 12H46q-12 0-12-12v-96c0-24 22-28 22-44z" fill="none" stroke="#fff" stroke-width="4"/><text x="70" y="228" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="800" font-size="54" fill="${v===1?'#0b2f52':'#fff'}">${i+1}</text></svg>`};
+function male(){
+$('l0').innerHTML=S.map((s,i)=>`<li class="${z(i)}"><div class="nr" aria-hidden="true">${i+1}</div><div class="kt"><div><h3>${s.k}</h3><p>${s.a}, ${s.m} Min.${i>n?', '+vor(i):''}</p></div>${i===n?knopf(i):i<n?'<b>erledigt</b>':''}</div><div class="q" aria-hidden="true"></div><p class="bd">${i<n?'Abgegeben, Lösung sichtbar':(i===4?'Abgeschlossen, wenn: ':'Weiter, wenn: ')+s.b}</p></li>`).join('');
+$('fl').innerHTML=S.map((s,i)=>`<button id="b${i}" data-w="${i}" aria-pressed="${i===w}" aria-label="Schritt ${i+1}: ${s.k}, ${i<n?'erledigt':i===n?'jetzt dran':'noch zu'}">${flasche(i)}</button>`).join('');
+$('nam').innerHTML=S.map((s,i)=>`<div><b>${s.s}</b>${i<n?'voll':i===n?'läuft':'leer'}</div>`).join('');
+const s=S[w];$('inx').innerHTML=`<div class="tx"><h3>${w+1}: ${s.k}</h3><p>${s.a}, ${s.m} Min. ${s.t}</p><p class="be">${w<n?'Abgegeben, Lösung sichtbar':w===n?'Voll, wenn: '+s.b:'Dieser Schritt '+vor(w)+'.'}</p></div>${w===n?knopf(w):''}`;
+$('zl').innerHTML=`${n} von 5 <span>Schritten erledigt</span>`;
+$('g2').innerHTML=S.map((s,i)=>`<li class="${z(i)}"><div><h3>${s.k}</h3><p>${s.a}, ${s.m} Min.</p></div><svg viewBox="0 0 76 76" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" aria-hidden="true">${I[i]}</svg><div class="st">${i<n?'Abgegeben, Lösung sichtbar':i===n?`<span>Fertig, wenn: ${s.b}</span>${knopf(i)}`:vor(i).replace('ö','Ö')}</div></li>`).join('');
+for(let i=0;i<3;i++){$('d'+i).hidden=i!==d;$('t'+i).setAttribute('aria-pressed',i===d)}
+}
+const N=['schrittkette','foerderband','kacheln'],hash=()=>{const i=N.indexOf(location.hash.slice(1));d=i<0?0:i;male()};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.d){d=+b.dataset.d;try{history.replaceState(null,'','#'+N[d])}catch{}male();$('t'+d).focus()}
+else if(b.dataset.w){w=+b.dataset.w;male();$('b'+w).focus()}
+else if(b.dataset.ok){const i=+b.dataset.ok;n=i+1;w=Math.min(n,4);male();$('mel').textContent=n<5?`Schritt ${n} abgegeben, die Lösung ist sichtbar. Schritt ${n+1} ist jetzt offen.`:'Alle Schritte erledigt. Lernpfad abgeschlossen.';($('d'+d).querySelector('[data-ok]')||$('neu')).focus()}
+else if(b.id==='neu'){n=w=0;male();$('mel').textContent='Fortschritt zurückgesetzt.'}});
+addEventListener('hashchange',hash);hash();
+}
+</script>
+</body>
+</html>
